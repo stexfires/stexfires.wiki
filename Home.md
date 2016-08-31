@@ -1,4 +1,4 @@
 Welcome to the **stexfires** wiki!
 
-* [Websites](Websites)
+* [Wikipedia articles](Wikipedia-articles)
 * [Tools](Tools)

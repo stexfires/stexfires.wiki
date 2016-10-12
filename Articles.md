@@ -1,10 +1,10 @@
 # List of articles and blogs
 
 ## Articles
+### Java
 * [9 features you need to demand from a hosted continuous integration service](https://zeroturnaround.com/rebellabs/9-features-you-need-to-demand-from-a-hosted-continuous-integration-service/)
 * [Writing Comparators - The Java 8 Way](http://praveer09.github.io/technology/2016/06/21/writing-comparators-the-java8-way/)
 * [55 New Features in Java SE 8](http://virtualjug.com/55-new-features-in-java-se-8-by-simon-ritter/)
-* [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
 * [How to avoid ruining your world with lambdas in Java 8](https://zeroturnaround.com/rebellabs/how-to-avoid-ruining-your-world-with-lambdas-in-java-8/)
 * [Java 8 StringJoiner – Old Wine With a New Bottle](https://dzone.com/articles/java-8-stringjoiner-old-wine-with-new-bottle)
 * [Infinite Streams May Remove Accidental Complexity](http://blog.agiledeveloper.com/2016/06/infinite-streams-may-remove-accidental_29.html)
@@ -13,17 +13,33 @@
 * [Making Code Readable With Optional](https://dzone.com/articles/making-code-readable-with-optional)
 * [Java 8 Top Tips](https://blog.jetbrains.com/idea/2016/07/java-8-top-tips/)
 * [Getting Started with Lambda Expressions](https://community.oracle.com/docs/DOC-1003597)
-* [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
 * [An introduction to the java.util.stream library](http://www.ibm.com/developerworks/java/library/j-java-streams-1-brian-goetz/index.html)
-* [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
+* [Functional Data Structures with Java 8 [JavaOne`16]](https://speakerdeck.com/shelajev/functional-data-structures-with-java-8-javaone-16)
+* [vJUG24 - Functional Libraries for Java 8](https://speakerdeck.com/rgra/vjug24-functional-libraries-for-java-8)
+* [vJUG24 Session on Optional](https://stuartmarks.wordpress.com/2016/09/27/vjug24-session-on-optional/)
+* [Java 8 Code Swim ](https://blogs.oracle.com/java/java-8-code-swim)
+* [Streams: The Real Powerhouse in Java 8](http://virtualjug.com/streams-the-real-powerhouse-in-java-8/)
+* [Refactoring to Functional Style with Java 8](https://blogs.oracle.com/java/refactoring-to-functional-style-with-java-8)
+* [A Guide To Java Regular Expressions API](http://www.baeldung.com/regular-expressions-java)
 * [1 Exception To The Power of JDK 8 Collectors](https://www.azul.com/exception-power-collectors-jdk-8/)
-* [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
 * [The top 5 Java 8 features for developers](http://www.infoworld.com/article/3113752/java/the-top-5-java-8-features-for-developers.html)
 * [Applying Java 8 Idioms to Existing Code](https://www.infoq.com/presentations/java8-lambda-streams)
-* [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
 * [Getters and Setters are Evil](http://www.marcus-biel.com/getters-and-setters-are-evil/)
+
+### JUnit
+* [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
+* [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
+* [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
+
+### Data
+* [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
+
+### Git
+* [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
 * [Oh shit, git!](http://ohshitgit.com/)
-* [Functional Data Structures with Java 8 [JavaOne`16]](https://speakerdeck.com/shelajev/functional-data-structures-with-java-8-javaone-16)
+
+### Gradle
+* [Introducing Build Scans ](https://blog.gradle.org/introducing-build-scans)
 
 ## Blogs
 * [blog.codefx.org](http://blog.codefx.org/cat/java/)

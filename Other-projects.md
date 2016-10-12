@@ -27,3 +27,11 @@
 * [shekhargulati/strman-java](https://github.com/shekhargulati/strman-java)
 * [fcoury/jfilehelpers](https://github.com/fcoury/jfilehelpers)
 * [amaembo/streamex](https://github.com/amaembo/streamex)
+* [JosePaumard/streams-utils](https://github.com/JosePaumard/streams-utils)
+* [joel-costigliola/assertj](https://github.com/joel-costigliola/assertj)
+* [mintern-java/functions](https://github.com/mintern-java/functions)
+
+## Other
+* [JinQ - Easy database queries for Java 8](http://www.jinq.org/)
+* [fugue -Functional Extensions](https://bitbucket.org/atlassian/fugue)
+* [Eclipse Collections](https://www.eclipse.org/collections/)

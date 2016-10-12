@@ -1,7 +1,5 @@
-# List of articles and blogs
-
-## Articles
-### Java
+# Articles
+## Java
 * [9 features you need to demand from a hosted continuous integration service](https://zeroturnaround.com/rebellabs/9-features-you-need-to-demand-from-a-hosted-continuous-integration-service/)
 * [Writing Comparators - The Java 8 Way](http://praveer09.github.io/technology/2016/06/21/writing-comparators-the-java8-way/)
 * [55 New Features in Java SE 8](http://virtualjug.com/55-new-features-in-java-se-8-by-simon-ritter/)
@@ -26,17 +24,17 @@
 * [Applying Java 8 Idioms to Existing Code](https://www.infoq.com/presentations/java8-lambda-streams)
 * [Getters and Setters are Evil](http://www.marcus-biel.com/getters-and-setters-are-evil/)
 
-### JUnit
+## JUnit
 * [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
 * [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
 * [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
 * [The Basics of JUnit 5 – A Preview](http://www.baeldung.com/junit-5-preview)
 * [JUnit 5 - Basics ](https://dzone.com/articles/junit-5-basics)
 
-### Data
+## Data
 * [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
 
-### Git and GitHub
+## Git and GitHub
 * [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
 * [Oh shit, git!](http://ohshitgit.com/)
 * [Publish Your Project Documentation with GitHub Pages](https://github.com/blog/2233-publish-your-project-documentation-with-github-pages)
@@ -44,10 +42,10 @@
 * [Git Cheat Sheet (git-tower)](https://www.git-tower.com/blog/git-cheat-sheet/)
 * [Git Cheat Sheet (scotch.io)](https://scotch.io/bar-talk/git-cheat-sheet)
 
-### Gradle
+## Gradle
 * [Introducing Build Scans ](https://blog.gradle.org/introducing-build-scans)
 
-## Blogs
+# Blogs
 * [blog.codefx.org](http://blog.codefx.org/cat/java/)
 * [Praveer's Musings](https://praveer09.github.io/)
 * [The Gradle Blog](https://blog.gradle.org/)

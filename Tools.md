@@ -1,4 +1,4 @@
-# Used tools
+# Programs and tools used by _stexfires_
 
 * [Gradle](http://gradle.org/)
 * [Github and git](https://github.com/)

@@ -30,13 +30,16 @@
 * [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
 * [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
 * [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
+* [The Basics of JUnit 5 – A Preview](http://www.baeldung.com/junit-5-preview)
+* [JUnit 5 - Basics ](https://dzone.com/articles/junit-5-basics)
 
 ### Data
 * [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
 
-### Git
+### Git and GitHub
 * [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
 * [Oh shit, git!](http://ohshitgit.com/)
+* [Publish Your Project Documentation with GitHub Pages](https://github.com/blog/2233-publish-your-project-documentation-with-github-pages)
 
 ### Gradle
 * [Introducing Build Scans ](https://blog.gradle.org/introducing-build-scans)
@@ -52,3 +55,4 @@
 * [Java Public House](http://www.javapubhouse.com/)
 * [IntelliJ IDEA Blog](https://blog.jetbrains.com/idea/)
 * [Java Code Geeks](https://www.javacodegeeks.com/)
+* [Angelika Langer](http://www.angelikalanger.com/Publications.html)

@@ -23,6 +23,7 @@
 * [The top 5 Java 8 features for developers](http://www.infoworld.com/article/3113752/java/the-top-5-java-8-features-for-developers.html)
 * [Applying Java 8 Idioms to Existing Code](https://www.infoq.com/presentations/java8-lambda-streams)
 * [Getters and Setters are Evil](http://www.marcus-biel.com/getters-and-setters-are-evil/)
+* [Applying Java 8 Idioms to Existing Code](http://trishagee.github.io/presentation/refactoring_to_java_8/)
 
 ## JUnit
 * [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
@@ -56,3 +57,5 @@
 * [IntelliJ IDEA Blog](https://blog.jetbrains.com/idea/)
 * [Java Code Geeks](https://www.javacodegeeks.com/)
 * [Angelika Langer](http://www.angelikalanger.com/Publications.html)
+* [Jenkov](http://tutorials.jenkov.com/)
+* [Modern Code (nosid)](http://www.nosid.org/)

@@ -26,3 +26,4 @@
 * [streamsets/datacollector](https://github.com/streamsets/datacollector)
 * [shekhargulati/strman-java](https://github.com/shekhargulati/strman-java)
 * [fcoury/jfilehelpers](https://github.com/fcoury/jfilehelpers)
+* [amaembo/streamex](https://github.com/amaembo/streamex)

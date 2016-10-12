@@ -34,10 +34,9 @@
 ## Data
 * [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
 
-## Git and GitHub
+## Git
 * [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
 * [Oh shit, git!](http://ohshitgit.com/)
-* [Publish Your Project Documentation with GitHub Pages](https://github.com/blog/2233-publish-your-project-documentation-with-github-pages)
 * [Git Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
 * [Git Cheat Sheet (git-tower)](https://www.git-tower.com/blog/git-cheat-sheet/)
 * [Git Cheat Sheet (scotch.io)](https://scotch.io/bar-talk/git-cheat-sheet)

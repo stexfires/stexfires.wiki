@@ -1,5 +1,4 @@
-# Articles
-## Java
+# Java
 * [9 features you need to demand from a hosted continuous integration service](https://zeroturnaround.com/rebellabs/9-features-you-need-to-demand-from-a-hosted-continuous-integration-service/)
 * [Writing Comparators - The Java 8 Way](http://praveer09.github.io/technology/2016/06/21/writing-comparators-the-java8-way/)
 * [55 New Features in Java SE 8](http://virtualjug.com/55-new-features-in-java-se-8-by-simon-ritter/)
@@ -25,27 +24,27 @@
 * [Getters and Setters are Evil](http://www.marcus-biel.com/getters-and-setters-are-evil/)
 * [Applying Java 8 Idioms to Existing Code](http://trishagee.github.io/presentation/refactoring_to_java_8/)
 
-## JUnit
+# JUnit
 * [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
 * [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
 * [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
 * [The Basics of JUnit 5 – A Preview](http://www.baeldung.com/junit-5-preview)
 * [JUnit 5 - Basics ](https://dzone.com/articles/junit-5-basics)
 
-## Data
+# Data
 * [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
 
-## Git
+# Git
 * [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
 * [Oh shit, git!](http://ohshitgit.com/)
 * [Git Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
 * [Git Cheat Sheet (git-tower)](https://www.git-tower.com/blog/git-cheat-sheet/)
 * [Git Cheat Sheet (scotch.io)](https://scotch.io/bar-talk/git-cheat-sheet)
 
-## Gradle
+# Gradle
 * [Introducing Build Scans ](https://blog.gradle.org/introducing-build-scans)
 
-## API Design
+# API Design
 * [Random - API Design Guidelines](http://blog.isnotworking.com/2007/05/api-design-guidelines.html)
 * [Review of Practical API Design by Jaroslav Tulach](http://lambda-the-ultimate.org/node/3067)
 * [A Tale of Four API Designs: Dissecting Common API Architectures](http://nordicapis.com/a-tale-of-four-api-designs-dissecting-common-api-architectures/)
@@ -80,18 +79,3 @@
 * [How to Design a Good API & Why it Matters](https://www.infoq.com/presentations/effective-api-design)
 * [Fundamentals of good API designing](https://www.javacodegeeks.com/2013/05/fundamentals-of-good-api-designing.html)
 * [API Design and Implementation in Java](https://www.linkedin.com/pulse/api-design-implementation-java-celine-miller)
-
-# Blogs
-* [blog.codefx.org](http://blog.codefx.org/cat/java/)
-* [Praveer's Musings](https://praveer09.github.io/)
-* [The Gradle Blog](https://blog.gradle.org/)
-* [ZeroTurnaround](https://zeroturnaround.com/tag/zeroturnaround/)
-* [RebelLabs](https://zeroturnaround.com/tag/rebellabs/)
-* [DZone Java](https://dzone.com/java-jdk-development-tutorials-tools-news)
-* [agiledeveloper](http://blog.agiledeveloper.com/)
-* [Java Public House](http://www.javapubhouse.com/)
-* [IntelliJ IDEA Blog](https://blog.jetbrains.com/idea/)
-* [Java Code Geeks](https://www.javacodegeeks.com/)
-* [Angelika Langer](http://www.angelikalanger.com/Publications.html)
-* [Jenkov](http://tutorials.jenkov.com/)
-* [Modern Code (nosid)](http://www.nosid.org/)

@@ -1,6 +1,7 @@
 Welcome to the **stexfires** wiki!
 
 * [Wikipedia articles](Wikipedia-articles)
-* [Articles and Blogs](Articles and Blogs)
+* [Articles](Articles)
+* [Blogs](Blogs)
 * [Tools](Tools)
 * [Other projects] (Other-projects)

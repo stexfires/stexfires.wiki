@@ -1,3 +1,5 @@
+These are useful articles for the development of stexfires.
+
 # Java
 * [9 features you need to demand from a hosted continuous integration service](https://zeroturnaround.com/rebellabs/9-features-you-need-to-demand-from-a-hosted-continuous-integration-service/)
 * [Writing Comparators - The Java 8 Way](http://praveer09.github.io/technology/2016/06/21/writing-comparators-the-java8-way/)

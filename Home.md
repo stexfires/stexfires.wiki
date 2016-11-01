@@ -1,4 +1,4 @@
-Welcome to the **stexfires** wiki!
+Welcome to the _stexfires_ wiki!
 
 * [Articles](Articles)
 * [Blogs](Blogs)

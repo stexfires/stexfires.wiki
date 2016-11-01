@@ -1,3 +1,5 @@
+These are other projects with similar topics as _stexfires_.
+
 # GitHub projects
 * [clarkgrubb/data-tools](https://github.com/clarkgrubb/data-tools)
 * [harelba/q](https://github.com/harelba/q)

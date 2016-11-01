@@ -1,4 +1,4 @@
-These are useful articles for the development of stexfires.
+These are useful articles for the development of _stexfires_.
 
 # Java
 * [9 features you need to demand from a hosted continuous integration service](https://zeroturnaround.com/rebellabs/9-features-you-need-to-demand-from-a-hosted-continuous-integration-service/)

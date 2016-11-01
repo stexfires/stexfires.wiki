@@ -1,3 +1,5 @@
+These are useful blogs for the development of _stexfires_.
+
 * [blog.codefx.org](http://blog.codefx.org/cat/java/)
 * [Praveer's Musings](https://praveer09.github.io/)
 * [The Gradle Blog](https://blog.gradle.org/)

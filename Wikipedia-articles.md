@@ -1,13 +1,13 @@
-# Useful *Wikipedia* articles
+These are useful _Wikipedia_ articles for the development of _stexfires_.
 
-## Text / File / Data
+# Text / File / Data
 * [Plain text](https://en.wikipedia.org/wiki/Plain_text)
 * [Text file](https://en.wikipedia.org/wiki/Text_file)
 * [Flat file database](https://en.wikipedia.org/wiki/Flat_file_database)
 * [Data file](https://en.wikipedia.org/wiki/Data_file)
 * [Unstructured data](https://en.wikipedia.org/wiki/Unstructured_data)
 
-## File formats
+# File formats
 * [File format](https://en.wikipedia.org/wiki/File_format)
   * [List of file formats](https://en.wikipedia.org/wiki/List_of_file_formats)
   * [List of filename extensions](https://en.wikipedia.org/wiki/List_of_filename_extensions)
@@ -36,9 +36,9 @@
   * [Lightweight markup language](https://en.wikipedia.org/wiki/Lightweight_markup_language)
   * [Comparison of document markup languages](https://en.wikipedia.org/wiki/Comparison_of_document_markup_languages)
 
-## Compare
+# Compare
 * [Data comparison](https://en.wikipedia.org/wiki/Data_comparison)
 
-## Data type
+# Data type
 * [Data type](https://en.wikipedia.org/wiki/Data_type)
 * [Dates and numbers](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers)

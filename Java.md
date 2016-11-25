@@ -1,3 +1,7 @@
+The programming language of the project is [Java 8](https://www.oracle.com/java/).
+
+[Java™ Platform, Standard Edition 8, API Specification](https://docs.oracle.com/javase/8/docs/api/)
+
 These are useful **Java** articles for the development of _stexfires_.
 
 ## Java articles ##

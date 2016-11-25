@@ -1,4 +1,4 @@
-The source code of *stexfires* should be tested with [JUnit 5](http://junit.org/junit5/).
+The source code of _stexfires_ should be tested with [JUnit 5](http://junit.org/junit5/).
 
 ## JUnit ##
 * [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)

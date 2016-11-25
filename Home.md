@@ -1,8 +1,11 @@
 Welcome to the _stexfires_ wiki!
 
-* [Articles](Articles)
+* [API Design](API-Design)
 * [Blogs](Blogs)
+* [Git and GitHub](Git-and-GitHub)
+* [Gradle build tool](Gradle-build-tool)
+* [IntelliJ IDEA](IntelliJ-IDEA)
+* [Java](Java)
 * [Other projects](Other-projects)
-* [Tools](Tools)
-* [Videos, talks and presentations](Videos,-talks-and-presentations)
+* [Testing](Testing)
 * [Wikipedia articles](Wikipedia-articles)

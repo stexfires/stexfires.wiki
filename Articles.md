@@ -26,25 +26,8 @@ These are useful articles for the development of _stexfires_.
 * [Getters and Setters are Evil](http://www.marcus-biel.com/getters-and-setters-are-evil/)
 * [Applying Java 8 Idioms to Existing Code](http://trishagee.github.io/presentation/refactoring_to_java_8/)
 
-# JUnit
-* [Using JUnit 5 in IntelliJ IDEA](https://blog.jetbrains.com/idea/2016/08/using-junit-5-in-intellij-idea/)
-* [JUnit Cheat Sheet](http://zeroturnaround.com/rebellabs/junit-cheat-sheet/)
-* [JUnit 5: Next Generation Testing on the JVM with Nicolai Parlog](http://zeroturnaround.com/rebellabs/junit-5-next-generation-testing-on-the-jvm-with-nicolai-parlog/)
-* [The Basics of JUnit 5 – A Preview](http://www.baeldung.com/junit-5-preview)
-* [JUnit 5 - Basics ](https://dzone.com/articles/junit-5-basics)
-
 # Data
 * [The Definitive Data Integration Glossary](http://solutionsreview.com/data-integration/the-definitive-data-integration-glossary/)
-
-# Git
-* [Git Tutorial – The Ultimate Guide](https://www.javacodegeeks.com/2016/07/git-tutorial.html)
-* [Oh shit, git!](http://ohshitgit.com/)
-* [Git Commands and Best Practices Cheat Sheet](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
-* [Git Cheat Sheet (git-tower)](https://www.git-tower.com/blog/git-cheat-sheet/)
-* [Git Cheat Sheet (scotch.io)](https://scotch.io/bar-talk/git-cheat-sheet)
-
-# Gradle
-* [Introducing Build Scans ](https://blog.gradle.org/introducing-build-scans)
 
 # API Design
 * [Random - API Design Guidelines](http://blog.isnotworking.com/2007/05/api-design-guidelines.html)

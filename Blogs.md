@@ -13,3 +13,7 @@ These are useful blogs for the development of _stexfires_.
 * [Angelika Langer](http://www.angelikalanger.com/Publications.html)
 * [Jenkov](http://tutorials.jenkov.com/)
 * [Modern Code (nosid)](http://www.nosid.org/)
+* [Baeldung](http://www.baeldung.com/)
+* [Oracle - Java](https://blogs.oracle.com/java/java)
+* [Code Affine](http://www.codeaffine.com/blog/)
+* [How To Program Blog](http://howtoprogram.xyz/)

@@ -17,6 +17,7 @@ The source code of _stexfires_ should be tested with [JUnit 5](http://junit.org/
 * [Code Affine: JUnit 5 – A First Look at the Next Generation of JUnit](http://www.codeaffine.com/2016/02/18/junit-5-first-look/)
 * [GitHub: JUnit 5 Quick Start Guide and Advanced](https://dmitrij-drandarov.github.io/JUnit5-Quick-Start-Guide-and-Advanced/)
 * [GitHub: github.com/junit-team/junit5-samples](https://github.com/junit-team/junit5-samples)
+* [YouTube: Deep Dive into JUnit 5 by Sam Brannen](https://www.youtube.com/watch?v=UHN_HcjZa7o)
 
 ## Other testing or specification frameworks ##
 * [Spek -A Kotlin Specification Framework for the JVM](http://jetbrains.github.io/spek/)

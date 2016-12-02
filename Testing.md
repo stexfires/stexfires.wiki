@@ -1,6 +1,6 @@
 The source code of _stexfires_ should be tested with [JUnit 5](http://junit.org/junit5/).
 
-## JUnit ##
+## JUnit 5 ##
 * [Official: JUnit 5 page](http://junit.org/junit5/)
 * [Official: JUnit 5 User Guide](http://junit.org/junit5/docs/current/user-guide/)
 * [Official: github.com/junit-team/junit5](https://github.com/junit-team/junit5)

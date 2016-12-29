@@ -10,3 +10,6 @@ The source code and the project is hosted at [GitHub](https://github.com/). It u
 ## GitHub ##
 * [GitHub Pages - Websites for you and your projects](https://pages.github.com/)
 * [The GitHub Blog](https://github.com/blog/)
+
+## Git tools ##
+* [GitKraken](https://www.gitkraken.com/)
